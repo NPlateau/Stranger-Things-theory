@@ -1,1 +1,1 @@
-# Stranger-Thins-theory
+# Stranger-Things-theory
